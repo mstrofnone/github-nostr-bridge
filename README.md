@@ -122,6 +122,13 @@ The test suite uses a **throwaway test-only key** (`"11"×32`) and never
 touches live relays; discovery is unit-tested against an in-memory fake pool.
 `--target <event-id>` bypasses relay discovery for status/comment events.
 
+### Runtime pitfall (fixed): Node native WebSocket
+nostr-tools' relay pool + Node 22's built-in (undici) WebSocket can crash with
+`RangeError: Maximum call stack size exceeded` when a relay connection fails
+(ws.onerror → close() → error recursion). The bridge therefore forces the `ws`
+package via `useWebSocketImplementation` — this is why `ws` is a hard
+dependency even though Node >= 22 has a global WebSocket.
+
 ## Limitations (Phase 1)
 
 - Covers `pull_request` (opened, synchronize, closed, reopened,
