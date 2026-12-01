@@ -8,7 +8,8 @@ export function pubkeyFromSecret(secretKeyHex) {
 }
 
 export function signEvent(template, secretKeyHex) {
-  return finalizeEvent(template, hexToBytes(secretKeyHex));
+  const full = { created_at: Math.floor(Date.now() / 1000), ...template };
+  return finalizeEvent(full, hexToBytes(secretKeyHex));
 }
 
 export function withTimeout(promise, ms, label = 'operation') {

@@ -1,0 +1,46 @@
+{
+  "action": "created",
+  "issue": {
+    "url": "https://api.github.com/repos/mstrofnone/nmc-rpc-explorer/issues/7",
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer/pull/7",
+    "number": 7,
+    "state": "open",
+    "title": "Add name_show -stream flag for live updates",
+    "user": {
+      "login": "mstrofnone",
+      "id": 19812340,
+      "type": "User",
+      "html_url": "https://github.com/mstrofnone"
+    },
+    "pull_request": {
+      "url": "https://api.github.com/repos/mstrofnone/nmc-rpc-explorer/pulls/7",
+      "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer/pull/7"
+    }
+  },
+  "comment": {
+    "url": "https://api.github.com/repos/mstrofnone/nmc-rpc-explorer/issues/comments/3918273645",
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer/pull/7#issuecomment-3918273645",
+    "id": 3918273645,
+    "user": {
+      "login": "v0ltr0x",
+      "id": 55221098,
+      "type": "User"
+    },
+    "body": "Tested on regtest — the ZMQ reconnect logic looks solid now. One nit: the flag help text still says \"poll\".",
+    "created_at": "2026-11-29T21:03:11Z"
+  },
+  "repository": {
+    "id": 714829001,
+    "name": "nmc-rpc-explorer",
+    "full_name": "mstrofnone/nmc-rpc-explorer",
+    "private": false,
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer",
+    "clone_url": "https://github.com/mstrofnone/nmc-rpc-explorer.git",
+    "default_branch": "main"
+  },
+  "sender": {
+    "login": "v0ltr0x",
+    "id": 55221098,
+    "type": "User"
+  }
+}

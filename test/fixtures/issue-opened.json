@@ -1,0 +1,36 @@
+{
+  "action": "opened",
+  "issue": {
+    "url": "https://api.github.com/repos/mstrofnone/nmc-rpc-explorer/issues/4",
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer/issues/4",
+    "number": 4,
+    "state": "open",
+    "state_reason": null,
+    "title": "name_history returns stale data after update",
+    "body": "### What happened\n\nAfter a `name_update`, `name_history` keeps returning the old value until the next block.\n\n### Expected\n\nMempool-aware result or a documented caveat.",
+    "user": {
+      "login": "v0ltr0x",
+      "id": 55221098,
+      "type": "User"
+    },
+    "labels": [
+      {
+        "name": "bug"
+      }
+    ]
+  },
+  "repository": {
+    "id": 714829001,
+    "name": "nmc-rpc-explorer",
+    "full_name": "mstrofnone/nmc-rpc-explorer",
+    "private": false,
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer",
+    "clone_url": "https://github.com/mstrofnone/nmc-rpc-explorer.git",
+    "default_branch": "main"
+  },
+  "sender": {
+    "login": "v0ltr0x",
+    "id": 55221098,
+    "type": "User"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "action": "synchronize",
+  "number": 7,
+  "before": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4",
+  "after": "b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5",
+  "pull_request": {
+    "url": "https://api.github.com/repos/mstrofnone/nmc-rpc-explorer/pulls/7",
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer/pull/7",
+    "number": 7,
+    "state": "open",
+    "title": "Add name_show -stream flag for live updates",
+    "body": "## Summary\n\nAdds a `-stream` flag to `name_show` that watches for new name updates.\n\n- subscribes to ZMQ `hashblock`\n- re-resolves the name on each block\n\nCloses #4.",
+    "user": {
+      "login": "mstrofnone",
+      "id": 19812340,
+      "type": "User",
+      "html_url": "https://github.com/mstrofnone"
+    },
+    "head": {
+      "label": "mstrofnone:stream-name-show",
+      "ref": "stream-name-show",
+      "sha": "b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5",
+      "repo": {
+        "id": 714829001,
+        "name": "nmc-rpc-explorer",
+        "full_name": "mstrofnone/nmc-rpc-explorer",
+        "private": false,
+        "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer",
+        "clone_url": "https://github.com/mstrofnone/nmc-rpc-explorer.git",
+        "default_branch": "main"
+      }
+    },
+    "base": {
+      "label": "mstrofnone:main",
+      "ref": "main",
+      "sha": "d8cdc9302a10a71056bfe18419bb3858c4d7195a",
+      "repo": {
+        "id": 714829001,
+        "name": "nmc-rpc-explorer",
+        "full_name": "mstrofnone/nmc-rpc-explorer",
+        "private": false,
+        "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer",
+        "clone_url": "https://github.com/mstrofnone/nmc-rpc-explorer.git",
+        "default_branch": "main"
+      }
+    },
+    "requested_reviewers": [
+      {
+        "login": "v0ltr0x",
+        "id": 55221098,
+        "type": "User"
+      }
+    ],
+    "merged": false,
+    "merge_commit_sha": null,
+    "draft": false
+  },
+  "repository": {
+    "id": 714829001,
+    "name": "nmc-rpc-explorer",
+    "full_name": "mstrofnone/nmc-rpc-explorer",
+    "private": false,
+    "html_url": "https://github.com/mstrofnone/nmc-rpc-explorer",
+    "clone_url": "https://github.com/mstrofnone/nmc-rpc-explorer.git",
+    "default_branch": "main"
+  },
+  "sender": {
+    "login": "mstrofnone",
+    "id": 19812340,
+    "type": "User",
+    "html_url": "https://github.com/mstrofnone"
+  }
+}
