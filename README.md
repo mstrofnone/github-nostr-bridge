@@ -10,6 +10,16 @@ This is **Phase 1**: `pull_request`, `issues`, and `issue_comment` events.
 `push` → kind 30618 repo-state announcements and review-thread mirroring are
 deferred to a later phase.
 
+## Status
+
+The bridge is dogfooded live on
+[mstrofnone/nmc-rpc-explorer](https://github.com/mstrofnone/nmc-rpc-explorer).
+Receipts:
+
+- PR open → kind 1618 event `3c45cdbb1f265f1b9024bb9ba762bdf493ab6d4465007350d10ab9fbf80cf1eb` ([Actions run](https://github.com/mstrofnone/nmc-rpc-explorer/actions/runs/46611935917)).
+- PR merge → kind 1631 event `c3df80c41c5b727950fdae57c8fe9d7e987e5b9bdfc46991261f208f344fbf84` ([Actions run](https://github.com/mstrofnone/nmc-rpc-explorer/actions/runs/46612061808)).
+- PR close → kind 1632 event `0d3f3f8726b6c93214aede293dc98631bae4c161e7949d510dc256dc962421a1` ([Actions run](https://github.com/mstrofnone/nmc-rpc-explorer/actions/runs/46611746457)).
+
 ## How it works
 
 ```
